@@ -1,0 +1,67 @@
+/* Simple, neutral styles. Design comes next. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #1f2421;
+  background: #ffffff;
+}
+a { color: inherit; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 680px; }
+
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(255,255,255,0.95);
+  border-bottom: 1px solid #e6e8e6;
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.logo { font-weight: 700; text-decoration: none; }
+nav a { margin-left: 20px; text-decoration: none; color: #555; font-size: 0.95rem; }
+nav a:hover { color: #1f2421; }
+
+.hero { padding: 88px 0 64px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: #6b736d; margin: 0 0 12px; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 20px; max-width: 18ch; }
+.lead { font-size: 1.15rem; color: #444; max-width: 60ch; margin: 0; }
+
+.section { padding: 64px 0; }
+.section.alt { background: #f6f7f5; }
+h2 { font-size: 1.75rem; margin: 0 0 24px; }
+h3 { margin: 0 0 8px; font-size: 1.15rem; }
+.section-intro { margin: -12px 0 16px; color: #444; }
+
+.grid { display: grid; gap: 20px; }
+.grid.three { grid-template-columns: repeat(3, 1fr); }
+.grid.two { grid-template-columns: repeat(2, 1fr); }
+.card { background: #fff; border: 1px solid #e6e8e6; border-radius: 10px; padding: 22px; }
+.card p { margin: 0; color: #444; }
+.card .meta { font-size: 0.85rem; color: #6b736d; margin-bottom: 8px; }
+
+.filter { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  font: inherit; font-size: 0.9rem; cursor: pointer;
+  padding: 6px 14px; border-radius: 999px;
+  border: 1px solid #cfd4d0; background: #fff; color: #1f2421;
+}
+.chip.is-active { background: #1f2421; color: #fff; border-color: #1f2421; }
+.chip:focus-visible { outline: 2px solid #1f2421; outline-offset: 2px; }
+.filter-note { font-size: 0.85rem; color: #6b736d; margin: 12px 0 20px; }
+.herb[hidden] { display: none; }
+
+.steps { padding-left: 1.2em; margin: 0 0 24px; }
+.steps li { margin-bottom: 14px; }
+.closing { color: #444; }
+
+.site-footer { border-top: 1px solid #e6e8e6; padding: 28px 0; font-size: 0.9rem; color: #6b736d; }
+
+@media (max-width: 760px) {
+  .grid.three, .grid.two { grid-template-columns: 1fr; }
+  nav a { margin-left: 14px; font-size: 0.85rem; }
+  .hero { padding: 56px 0 40px; }
+}
+@media (max-width: 420px) {
+  nav { display: none; }
+}
